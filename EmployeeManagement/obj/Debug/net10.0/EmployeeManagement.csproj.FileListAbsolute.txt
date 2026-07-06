@@ -1,0 +1,14 @@
+D:\csharplearning\EmployeeManagement\obj\Debug\net10.0\EmployeeManagement.GeneratedMSBuildEditorConfig.editorconfig
+D:\csharplearning\EmployeeManagement\obj\Debug\net10.0\EmployeeManagement.AssemblyInfoInputs.cache
+D:\csharplearning\EmployeeManagement\obj\Debug\net10.0\EmployeeManagement.AssemblyInfo.cs
+D:\csharplearning\EmployeeManagement\obj\Debug\net10.0\EmployeeManagement.csproj.CoreCompileInputs.cache
+D:\csharplearning\EmployeeManagement\bin\Debug\net10.0\EmployeeManagement.exe
+D:\csharplearning\EmployeeManagement\bin\Debug\net10.0\EmployeeManagement.deps.json
+D:\csharplearning\EmployeeManagement\bin\Debug\net10.0\EmployeeManagement.runtimeconfig.json
+D:\csharplearning\EmployeeManagement\bin\Debug\net10.0\EmployeeManagement.dll
+D:\csharplearning\EmployeeManagement\bin\Debug\net10.0\EmployeeManagement.pdb
+D:\csharplearning\EmployeeManagement\obj\Debug\net10.0\EmployeeManagement.dll
+D:\csharplearning\EmployeeManagement\obj\Debug\net10.0\refint\EmployeeManagement.dll
+D:\csharplearning\EmployeeManagement\obj\Debug\net10.0\EmployeeManagement.pdb
+D:\csharplearning\EmployeeManagement\obj\Debug\net10.0\EmployeeManagement.genruntimeconfig.cache
+D:\csharplearning\EmployeeManagement\obj\Debug\net10.0\ref\EmployeeManagement.dll
